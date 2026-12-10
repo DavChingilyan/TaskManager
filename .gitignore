@@ -1,0 +1,30 @@
+# Build output
+bin/
+obj/
+out/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# Local databases
+*.db
+*.db-shm
+*.db-wal
+
+# Secrets and local settings (never commit these)
+appsettings.Local.json
+appsettings.Production.json
+secrets.json
+*.pfx
+
+# OS files
+.DS_Store
+Thumbs.db
